@@ -19,7 +19,7 @@ const App = () => {
   const steps = [
     {
       id: 1,
-      title: "การรับคำสั่งเสียง (Voice Input)",
+      title: "กการรับคำสั่งเสียง (Voice Input)",
       desc: "ผู้ใช้พูดคำสั่งผ่านไมโครโฟน เช่น 'ช่วยวิเคราะห์ไฟล์และสรุปงานให้หน่อย'",
       icon: <Mic className="w-8 h-8 text-blue-400" />,
       color: "blue",
